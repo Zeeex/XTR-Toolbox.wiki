@@ -1,0 +1,30 @@
+- Main Window
+  - `CTRL+N` - Toggle dark mode **(v2.0+)**
+- Startup Manager
+  - `CTRL+E` - Enable startup item
+  - `CTRL+D` - Disable startup item
+  - `CTRL+O` - Open directory of startup item
+  - `CTRL+C` - Copy selected item(s) information to clipboard
+  - `Delete Key` - Delete startup item
+  - `F5` - Quick refresh list
+- Services Manager
+  - `CTRL+S` - Start selected service
+  - `CTRL+D` - Stop selected service
+  - `CTRL+1` - Set selected service to **Disabled**
+  - `CTRL+2` - Set selected service to **Manual**
+  - `CTRL+3` - Set selected service to **Automatic**
+  - `CTRL+4` - Set selected service to **Automatic (Delayed)**
+- Software Manager
+  - `CTRL+R` - Uninstall selected software
+  - `CTRL+F` - Force Remove selected software
+  - `CTRL+O` - Open directory of software item
+  - `CTRL+J` - Open(Jump to) registry path of software item **(v2.0+)**
+  - `CTRL+C` - Copy selected item(s) information to clipboard
+- Windows Apps Manager
+  - `CTRL+D` - Delete selected apps
+  - `CTRL+R` - Repair/Reinstall all apps
+- Junk Files Cleaner
+  - `CTRL+S` - Start scan
+  - `CTRL+DEL` - Delete selected files
+- Chrome Extensions Manager
+  - `CTRL+DEL` - Delete selected extensions
