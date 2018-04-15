@@ -7,6 +7,7 @@
   - `CTRL+C` - Copy selected item(s) information to clipboard
   - `Delete Key` - Delete startup item
   - `F5` - Quick refresh list
+  - `CTRL+N` - Create a new startup entry **(v2.0+)**
 - Services Manager
   - `CTRL+S` - Start selected service
   - `CTRL+D` - Stop selected service
